@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Heart Disease Prediction</title>
+</head>
+<body>
+    <h1>Heart Disease Prediction System</h1>
+    <h2>Welcome!</h2>
+    <p>Your prediction application is running.</p>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Heart Disease Prediction</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #eef2f7;
+            margin: 0;
+            padding: 30px;
+        }
+
+        .container {
+            max-width: 750px;
+            margin: auto;
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px #ccc;
+        }
+
+        h1 {
+            text-align: center;
+            color: #174a7e;
+        }
+
+        .form-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+
+        label {
+            font-weight: bold;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 10px;
+            margin-top: 7px;
+            box-sizing: border-box;
+        }
+
+        button {
+            width: 100%;
+            padding: 14px;
+            margin-top: 25px;
+            background: #174a7e;
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-size: 17px;
+        }
+
+        .result {
+            text-align: center;
+            margin-top: 20px;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        @media(max-width: 600px) {
+            .form-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+<div class="container">
+
+    <h1>Heart Disease Prediction System</h1>
+
+    <form action="/predict" method="POST">
+
+        <div class="form-grid">
+
+            <div>
+                <label>Gender</label>
+                <select name="Gender" required>
+                    <option value="Male">Male</option>
+                    <option value="Female">Female</option>
+                </select>
+            </div>
+
+            <div>
+                <label>Age</label>
+                <input type="number" name="age" min="1" max="120" required>
+            </div>
+
+            <div>
+                <label>Education</label>
+                <select name="education" required>
+                    <option value="uneducated">Uneducated</option>
+                    <option value="primaryschool">Primary School</option>
+                    <option value="graduate">Graduate</option>
+                    <option value="postgraduate">Postgraduate</option>
+                </select>
+            </div>
+
+            <div>
+                <label>Current Smoker</label>
+                <select name="currentSmoker">
+                    <option value="0">No</option>
+                    <option value="1">Yes</option>
+                </select>
+            </div>
+
+            <div>
+                <label>Cigarettes Per Day</label>
+                <input type="number" name="cigsPerDay" min="0" required>
+            </div>
+
+            <div>
+                <label>Blood Pressure Medication</label>
+                <select name="BPMeds">
+                    <option value="0">No</option>
+                    <option value="1">Yes</option>
+                </select>
+            </div>
+
+            <div>
+                <label>Prevalent Stroke</label>
+                <select name="prevalentStroke">
+                    <option value="no">No</option>
+                    <option value="yes">Yes</option>
+                </select>
+            </div>
+
+            <div>
+                <label>Prevalent Hypertension</label>
+                <select name="prevalentHyp">
+                    <option value="0">No</option>
+                    <option value="1">Yes</option>
+                </select>
+            </div>
+
+            <div>
+                <label>Diabetes</label>
+                <select name="diabetes">
+                    <option value="0">No</option>
+                    <option value="1">Yes</option>
+                </select>
+            </div>
+
+            <div>
+                <label>Total Cholesterol</label>
+                <input type="number" name="totChol" min="0" required>
+            </div>
+
+            <div>
+                <label>Systolic BP</label>
+                <input type="number" step="any" name="sysBP" min="0" required>
+            </div>
+
+            <div>
+                <label>Diastolic BP</label>
+                <input type="number" step="any" name="diaBP" min="0" required>
+            </div>
+
+            <div>
+                <label>BMI</label>
+                <input type="number" step="any" name="BMI" min="0" required>
+            </div>
+
+            <div>
+                <label>Heart Rate</label>
+                <input type="number" name="heartRate" min="0" required>
+            </div>
+
+            <div>
+                <label>Glucose</label>
+                <input type="number" name="glucose" min="0" required>
+            </div>
+
+        </div>
+
+        <button type="submit">Predict Heart Disease Risk</button>
+
+    </form>
+
+    {% if prediction %}
+        <div class="result">{{ prediction }}</div>
+    {% endif %}
+
+    <p style="text-align:center; color:gray; font-size:12px;">
+        Educational project only. This prediction is not a medical diagnosis.
+    </p>
+
+</div>
+</body>
+</html>
