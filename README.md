@@ -9,8 +9,10 @@ The project uses machine learning techniques to analyze various health-related f
 
 A Flask-based web application is developed to allow users to enter patient details and receive prediction results through a user-friendly interface.
 
-## 📁 Project Structure
 
+## 📂 Project Structure
+
+```text
 Internship-Project/
 │
 ├── Data/
@@ -30,6 +32,11 @@ Internship-Project/
 ├── README.md
 ├── Requirements.txt
 └── app.py
+```
+
+## 📌 Project Overview
+
+**Heart Disease Prediction Using Machine Learning** is a classification project developed to predict potential heart disease risk using patient health information.
 
 ## 🎯 Project Objectives
 
