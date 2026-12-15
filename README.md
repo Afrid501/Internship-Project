@@ -1,5 +1,5 @@
 # Internship-Project
-# ❤️ Heart Disease Prediction Using Machine Learning
+# Heart Disease Prediction Using Machine Learning
 
 ## 📌 Project Overview
 
@@ -10,7 +10,6 @@ The project uses machine learning techniques to analyze various health-related f
 A Flask-based web application is developed to allow users to enter patient details and receive prediction results through a user-friendly interface.
 
 ## 📁 Project Structure
-
 
 Internship-Project/
 │
